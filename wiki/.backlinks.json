@@ -1,83 +1,83 @@
 {
   "attention_is_all_you_need": [
     "index",
-    "Positional_Encoding",
-    "Multi_Head_Attention",
-    "Self_Attention",
-    "WMT14",
     "BLEU",
     "arXiv",
-    "Encoder_Decoder",
     "WMT_2014",
-    "Vaswani",
-    "WMT",
-    "NeurIPS_2017",
-    "NeurIPS",
     "FlashAttention",
-    "Transformer"
+    "NeurIPS",
+    "Transformer",
+    "WMT",
+    "Positional_Encoding",
+    "Vaswani",
+    "Encoder_Decoder",
+    "Self_Attention",
+    "WMT14",
+    "NeurIPS_2017",
+    "Multi_Head_Attention"
   ],
   "deep_residual_learning_for_image_recognition": [
     "index",
-    "COCO",
-    "Zhang_Xiangyu",
-    "Deep_Residual_Learning",
-    "Residual_Function",
-    "Residual_Network",
-    "ILSVRC_2015",
     "He_Kaiming",
-    "Image_Classification",
-    "CIFAR_10",
-    "ImageNet",
-    "Ren_Shaoqing",
-    "Shaoqing_Ren",
-    "Jian_Sun",
-    "ResNet",
-    "Skip_Connection",
-    "Sun_Jian",
-    "Residual_Learning",
     "Xiangyu_Zhang",
+    "ResNet",
+    "Zhang_Xiangyu",
+    "Residual_Network",
+    "Skip_Connection",
+    "Ren_Shaoqing",
+    "Residual_Learning",
     "CVPR_2016",
-    "VGG_nets"
+    "ImageNet",
+    "Deep_Residual_Learning",
+    "ILSVRC_2015",
+    "Image_Classification",
+    "Sun_Jian",
+    "Jian_Sun",
+    "VGG_nets",
+    "COCO",
+    "CIFAR_10",
+    "Shaoqing_Ren",
+    "Residual_Function"
   ],
   "flashattention_fast_and_memory_efficient_exact_attention": [
     "index",
-    "Fen_Kuai_Ji_Suan_Ce_Lue",
-    "Self_Attention",
-    "IO_Aware",
-    "Zhong_Ji_Suan_Ce_Lue",
-    "IOGan_Zhi_She_Ji",
+    "xFormers",
     "Hopper_Jia_Gou",
-    "PyTorch",
-    "Tiling",
-    "FlashAttention_2",
-    "FlashAttention_3",
-    "Recomputation",
-    "GPT_2",
+    "SDPA",
+    "FlashAttention",
+    "Online_Softmax",
+    "Fen_Kuai_Ji_Suan",
+    "IO_Aware",
+    "Transformer",
     "BERT_large",
     "IO_Gan_Zhi_She_Ji",
-    "SDPA",
+    "Zai_Xian_Softmax",
+    "Zhong_Ji_Suan_Ce_Lue",
+    "GPT_2",
     "IO_Gan_Zhi",
-    "A100",
-    "Hopper",
-    "Triton",
-    "Online_Softmax",
-    "FlashAttention",
+    "Recomputation",
+    "Self_Attention",
+    "PyTorch",
     "Zhong_Ji_Suan",
-    "Fen_Kuai_Ji_Suan",
+    "A100",
     "Zai_Xian_SoftmaxJi_Zhu",
+    "IOGan_Zhi_She_Ji",
+    "Hopper",
+    "Fen_Kuai_Ji_Suan_Ce_Lue",
+    "Triton",
     "Fan_Xiang_Chuan_Bo_Zhong_Ji_Suan",
-    "Transformer",
-    "xFormers",
-    "Zai_Xian_Softmax"
+    "FlashAttention_3",
+    "FlashAttention_2",
+    "Tiling"
   ],
   "lumina_arxiv_paper": [
     "index",
-    "arXiv",
     "arXiv_Paper",
-    "Lumina",
     "ResNet",
+    "arXiv",
+    "Transformer",
     "Residual_Learning",
-    "Transformer"
+    "Lumina"
   ],
   "a100": [
     "index",
@@ -97,18 +97,18 @@
   ],
   "coco": [
     "index",
-    "arXiv_Paper",
-    "Deep_Residual_Learning_for_Image_Recognition"
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "arXiv_Paper"
   ],
   "cvpr_2016": [
     "index",
-    "arXiv_Paper",
-    "Deep_Residual_Learning_for_Image_Recognition"
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "arXiv_Paper"
   ],
   "deep_residual_learning": [
     "index",
-    "arXiv_Paper",
-    "Deep_Residual_Learning_for_Image_Recognition"
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "arXiv_Paper"
   ],
   "encoder_decoder": [
     "index"
@@ -124,9 +124,9 @@
   ],
   "flashattention": [
     "index",
-    "arXiv_Paper",
     "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention",
-    "Attention_Is_All_You_Need"
+    "Attention_Is_All_You_Need",
+    "arXiv_Paper"
   ],
   "flashattention_2": [
     "index"
@@ -143,8 +143,8 @@
   ],
   "hopper": [
     "index",
-    "arXiv_Paper",
-    "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention"
+    "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention",
+    "arXiv_Paper"
   ],
   "hopper_jia_gou": [
     "index"
@@ -178,11 +178,11 @@
   ],
   "lumina": [
     "index",
-    "Lumina_arXiv_Paper",
-    "arXiv_Paper",
-    "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention",
     "Deep_Residual_Learning_for_Image_Recognition",
-    "Attention_Is_All_You_Need"
+    "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention",
+    "Attention_Is_All_You_Need",
+    "arXiv_Paper",
+    "Lumina_arXiv_Paper"
   ],
   "multi_head_attention": [
     "index"
@@ -213,8 +213,8 @@
   ],
   "resnet": [
     "index",
-    "Lumina_arXiv_Paper",
-    "Deep_Residual_Learning_for_Image_Recognition"
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "Lumina_arXiv_Paper"
   ],
   "residual_function": [
     "index"
@@ -248,10 +248,10 @@
   ],
   "transformer": [
     "index",
-    "Lumina_arXiv_Paper",
-    "arXiv_Paper",
     "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention",
-    "Attention_Is_All_You_Need"
+    "Attention_Is_All_You_Need",
+    "arXiv_Paper",
+    "Lumina_arXiv_Paper"
   ],
   "triton": [
     "index",
@@ -297,39 +297,88 @@
   ],
   "arxiv": [
     "index",
-    "Lumina_arXiv_Paper",
+    "Attention_Is_All_You_Need",
     "arXiv_Paper",
-    "Attention_Is_All_You_Need"
+    "Lumina_arXiv_Paper"
   ],
   "arxiv_paper": [
     "index",
-    "COCO",
-    "Deep_Residual_Learning",
     "He_Kaiming",
-    "BERT_large",
-    "Encoder_Decoder",
-    "Hopper",
     "FlashAttention",
-    "CVPR_2016"
+    "BERT_large",
+    "CVPR_2016",
+    "Deep_Residual_Learning",
+    "Encoder_Decoder",
+    "COCO",
+    "Hopper"
   ],
   "xformers": [
     "index",
     "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention"
   ],
-  "arxiv paper": [
-    "Lumina_arXiv_Paper",
-    "arXiv_Paper"
+  "residual learning": [
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "Lumina_arXiv_Paper"
   ],
-  "encoder-decoder": [
-    "arXiv_Paper",
-    "Attention_Is_All_You_Need"
-  ],
-  "he kaiming": [
-    "arXiv_Paper",
+  "deep residual learning": [
     "Deep_Residual_Learning_for_Image_Recognition"
   ],
-  "residual learning": [
-    "Lumina_arXiv_Paper",
+  "vgg nets": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "ilsvrc 2015": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "he, kaiming": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "zhang, xiangyu": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "ren, shaoqing": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "sun, jian": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "cvpr 2016": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "image classification": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "he kaiming": [
+    "Deep_Residual_Learning_for_Image_Recognition",
+    "arXiv_Paper"
+  ],
+  "zhang xiangyu": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "ren shaoqing": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "sun jian": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "cifar-10": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "residual network": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "xiangyu zhang": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "shaoqing ren": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "jian sun": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "residual function": [
+    "Deep_Residual_Learning_for_Image_Recognition"
+  ],
+  "skip connection": [
     "Deep_Residual_Learning_for_Image_Recognition"
   ],
   "self-attention": [
@@ -394,70 +443,21 @@
   "hopper 架构": [
     "FlashAttention_Fast_and_Memory_Efficient_Exact_Attention"
   ],
-  "deep residual learning": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "vgg nets": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "ilsvrc 2015": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "he, kaiming": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "zhang, xiangyu": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "ren, shaoqing": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "sun, jian": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "cvpr 2016": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "image classification": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "zhang xiangyu": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "ren shaoqing": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "sun jian": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "cifar-10": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "residual network": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "xiangyu zhang": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "shaoqing ren": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "jian sun": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "residual function": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
-  "skip connection": [
-    "Deep_Residual_Learning_for_Image_Recognition"
-  ],
   "positional encoding": [
     "Attention_Is_All_You_Need"
+  ],
+  "encoder-decoder": [
+    "Attention_Is_All_You_Need",
+    "arXiv_Paper"
   ],
   "wmt 2014": [
     "Attention_Is_All_You_Need"
   ],
   "neurips 2017": [
     "Attention_Is_All_You_Need"
+  ],
+  "arxiv paper": [
+    "arXiv_Paper",
+    "Lumina_arXiv_Paper"
   ]
 }
